@@ -122,7 +122,7 @@ I'm a passionate Computer Science Engineering student specializing in **IoT** at
 
 <div align="center">
 
-[![Mokesh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mokesh07&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Contribution graph](https://ghchart.rshah.org/00D9FF/moki3411h)](https://github.com/moki3411h)
 
 </div>
 
